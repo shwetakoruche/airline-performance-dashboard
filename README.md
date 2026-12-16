@@ -42,9 +42,9 @@ To find out when flights are most likely to be on time, how airlines and airport
 Microsoft Excel: Power Query, Data Model (Power Pivot), PivotTables, PivotCharts, slicers and conditional formatting.
 
 ## Data
--Source: US BTS TranStats, Reporting Carrier On-Time Performance
--Coverage: US domestic flights, July–September 2026
--On-time definition: arrival within 15 minutes of the scheduled time
+- Source: US BTS TranStats, Reporting Carrier On-Time Performance.
+- Coverage: US domestic flights, July–September 2026.
+- On-time definition: arrival within 15 minutes of the scheduled time.
 
 ## How to use
 Download the workbook, open it in desktop Excel and use the Airline slicer. The slicer does not work in the browser viewer.
