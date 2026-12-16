@@ -49,4 +49,4 @@ Microsoft Excel: Power Query, Data Model (Power Pivot), PivotTables, PivotCharts
 Download the workbook, open it in desktop Excel and use the Airline slicer. The slicer does not work in the browser viewer.
 
 ## Author
-Shweta
+SHWETA KORUCHE
